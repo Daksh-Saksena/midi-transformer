@@ -1,6 +1,9 @@
 Welcome to this project! Thanks for checking it out
 I created MIDI Transformer, a deep learning model that generates realistic piano music from scratch or by continuing existing compositions. The project explores how transformer architectures can learn musical patterns from classical MIDI files and produce high-quality multi-track music.
 
+> **Note:** This project was made during the starting days of AI! It was built as a fun, experimental project to explore what llms could do for music generaton. This taught me a lot about basics of AI and was infact one of my first Real Ai projects
+
+
 ## Overview
 
 This project is a solo effort. The core idea: apply transformers (GPT-style) to symbolic music. I trained the model mostly on the MAESTRO classical piano dataset. Unlike text models, this one learns pitch, timing, structure, tempo, and melodic motion all mapped using REMI tokenization. Outputs are proper MIDI files, ready for playback or editing.
